@@ -1,0 +1,73 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "red hood",
+    "collectionId": "3364879b-a31c-4191-bda2-b5222e2fc3da",
+    "dateExported": "2024-07-13T14:04:04.507Z",
+    "version": "1.2",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "c54ed51c-e760-4b68-be72-3d3ae73a5cdd",
+            "colId": "3364879b-a31c-4191-bda2-b5222e2fc3da",
+            "containerId": "",
+            "name": "auth-token",
+            "url": "{{RED_HOOD_KEYCLOAK_URL}}/protocol/openid-connect/token",
+            "method": "POST",
+            "sortNum": 10000,
+            "created": "2024-07-10T20:41:18.943Z",
+            "modified": "2024-07-11T20:42:29.759Z",
+            "headers": [],
+            "body": {
+                "type": "formencoded",
+                "raw": "",
+                "form": [
+                    {
+                        "name": "client_id",
+                        "value": "{{RED_HOOD_KEYCLOAK_CLIENT_ID}}"
+                    },
+                    {
+                        "name": "client_secret",
+                        "value": "{{RED_HOOD_KEYCLOAK_SECRET}}"
+                    },
+                    {
+                        "name": "grant_type",
+                        "value": "password"
+                    },
+                    {
+                        "name": "username",
+                        "value": "admin@redhood.com"
+                    },
+                    {
+                        "name": "password",
+                        "value": "admin"
+                    }
+                ]
+            },
+            "postReq": {
+                "inlineScripts": [
+                    {
+                        "script": [
+                            "tc.setVar(\"RED_HOOD_ACCESS_TOKEN\", tc.response.json.access_token);"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "_id": "594342fc-52d1-4d5b-abc2-abebaf09d8f5",
+            "colId": "3364879b-a31c-4191-bda2-b5222e2fc3da",
+            "containerId": "",
+            "name": "login",
+            "url": "{{RED_HOOD_API_URL}}/api/auth/login",
+            "method": "POST",
+            "sortNum": 30000,
+            "created": "2024-07-12T21:17:37.006Z",
+            "modified": "2024-07-13T13:53:37.044Z",
+            "headers": []
+        }
+    ],
+    "settings": {
+        "envId": "ae268d8f-d60b-4890-acc2-8ddf4a878d49"
+    },
+    "ref": "DLEav7E5y_JxnwkBwjezbOft2S8Wj4lRo3AfOnJ8ztpiv3HNxT7ZFILOPmx5Cs8NhI_wPVwus5Zd6yAOrWv-ew"
+}

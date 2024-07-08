@@ -1,0 +1,14 @@
+{
+    "open-in-vim.linux.gnome-terminal.args": "--full-screen",
+    "open-in-vim.openMethod": "integrated-terminal",
+    "files.exclude": {
+        "**/bin": true,
+        "**/obj": true
+    },
+    "cSpell.words": [
+        "appsettings",
+        "healthcheck",
+        "Keycloak",
+        "Npgsql"
+    ]
+}

@@ -1,0 +1,59 @@
+services:
+  keycloak_web:
+    image: quay.io/keycloak/keycloak:23.0.7
+    container_name: keycloak_web
+    environment:
+      # Database configuration
+      KC_DB: postgres
+      KC_DB_URL: jdbc:postgresql://keycloak_db:5432/keycloak
+      KC_DB_USERNAME: keycloak
+      KC_DB_PASSWORD: password
+
+      # Keycloak server configuration
+      KC_HOSTNAME: localhost
+      KC_HOSTNAME_PORT: 8080
+      KC_HOSTNAME_STRICT: false
+      KC_HOSTNAME_STRICT_HTTPS: false
+
+      # Keycloak additional settings
+      KC_LOG_LEVEL: info
+      KC_METRICS_ENABLED: true
+      KC_HEALTH_ENABLED: true
+      
+      # Keycloak admin user configuration
+      KEYCLOAK_ADMIN: admin
+      KEYCLOAK_ADMIN_PASSWORD: admin
+    command: start-dev
+    depends_on:
+      - keycloak_db
+    ports:
+      - 8080:8080  # Map port 8080 of the host to port 8080 of the container
+    restart: unless-stopped  # Automatically restart the container unless it is explicitly stopped
+
+  keycloak_db:
+    image: postgres:15
+    container_name: keycloak_db
+    volumes:
+      - postgres_data:/var/lib/postgresql/data  # Mount a volume for persistent storage
+    environment:
+      # PostgreSQL database configuration
+      POSTGRES_DB: keycloak
+      POSTGRES_USER: keycloak
+      POSTGRES_PASSWORD: password
+    restart: unless-stopped  # Automatically restart the container unless it is explicitly stopped
+
+  red_hood_db:
+    image: postgres:15
+    container_name: red_hood_db
+    volumes:
+      - red_hood_data:/var/lib/postgresql/data  # Mount a volume for persistent storage
+    environment:
+      # PostgreSQL database configuration
+      POSTGRES_DB: red_hood  # New database name
+      POSTGRES_USER: red_hood_user  # Adjust username as needed
+      POSTGRES_PASSWORD: red_hood_password  # Adjust password as needed
+    restart: unless-stopped  # Automatically restart the container unless it is explicitly stopped
+
+volumes:
+  postgres_data:  # Define a named volume for persistent storage of the PostgreSQL data
+  red_hood_data:  # Define a named volume for persistent storage of the red hood PostgreSQL data

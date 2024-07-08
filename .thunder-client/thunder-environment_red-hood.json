@@ -1,0 +1,19 @@
+{
+    "clientName": "Thunder Client",
+    "environmentName": "RED_HOOD_ENV",
+    "environmentId": "ae268d8f-d60b-4890-acc2-8ddf4a878d49",
+    "dateExported": "2024-07-13T14:03:48.729Z",
+    "version": "1.2",
+    "envFile": "/home/eduardo/projects/red-hood/backend/src/red-hood-api/.env",
+    "variables": [
+        {
+            "name": "RED_HOOD_ACCESS_TOKEN",
+            "value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIzM0padlZZOEhnM2FvUjBCamJtU0lTRUZ2b3d2SXZvNzBQSkVtR3VjNWNJIn0.eyJleHAiOjE3MjA4MTk1MDUsImlhdCI6MTcyMDgxOTIwNSwianRpIjoiMGIxMWEyMjItNzIzZi00ZTVlLTlhYmUtZGNiYjFlYjZhMzEyIiwiaXNzIjoiaHR0cDovL2xvY2FsaG9zdDo4MDgwL3JlYWxtcy9yZWQtaG9vZCIsImF1ZCI6ImFjY291bnQiLCJzdWIiOiIxZjZlYWUxOC04YTllLTQ5NmEtOWM2YS0wNTliYzg2ZjJiMWIiLCJ0eXAiOiJCZWFyZXIiLCJhenAiOiJyZWQtaG9vZC1jbGllbnQtaWQiLCJzZXNzaW9uX3N0YXRlIjoiNTg3OGFkYTMtODdjYi00YjVkLWE0ZWEtMDBlYmQ3ODQ5NGNiIiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyIqIl0sInJlYWxtX2FjY2VzcyI6eyJyb2xlcyI6WyJvZmZsaW5lX2FjY2VzcyIsInVtYV9hdXRob3JpemF0aW9uIiwiZGVmYXVsdC1yb2xlcy1yZWQgaG9vZCJdfSwicmVzb3VyY2VfYWNjZXNzIjp7ImFjY291bnQiOnsicm9sZXMiOlsibWFuYWdlLWFjY291bnQiLCJtYW5hZ2UtYWNjb3VudC1saW5rcyIsInZpZXctcHJvZmlsZSJdfX0sInNjb3BlIjoiZW1haWwgcHJvZmlsZSIsInNpZCI6IjU4NzhhZGEzLTg3Y2ItNGI1ZC1hNGVhLTAwZWJkNzg0OTRjYiIsImVtYWlsX3ZlcmlmaWVkIjpmYWxzZSwibmFtZSI6InJlZCBob29kIiwicHJlZmVycmVkX3VzZXJuYW1lIjoiYWRtaW5AcmVkaG9vZC5jb20iLCJnaXZlbl9uYW1lIjoicmVkIiwiZmFtaWx5X25hbWUiOiJob29kIiwiZW1haWwiOiJhZG1pbkByZWRob29kLmNvbSJ9.M-1WS5I4tLN8-iy-PdvJPl4F9m2NeXnh6LLVWzSzOpOkC7l7t9f16TcfiQAKUE00JYiJgE_hovSb1Y7NuWUNjQawvFdQLEtIsGKgOZQf149GeLigFdQMeVcNpA8IFCMwa-hBJz42XnSLzqHgz-QCNYov1FE-YIr1cXXjQCvpNhxYQhqDKRFAasfa-bfk4VpX9T0Ob4o7zt7Dd7ty-K9427kt2zFI1-w4a368eDgZC2FqR8fJwhPlR5VfllluZ9AtdO7dabwBPeY7ekymsukJpRTornZF7I0agm8nhnV8G_Md0yG_1R4FHgViXwITubAnoHw6mKawn0l1aY6G9m1Ebw"
+        },
+        {
+            "name": "RED_HOOD_API_URL",
+            "value": "http://localhost:5000"
+        }
+    ],
+    "ref": "bRT4E3B7H3gQnXouXBhiAyb1YnCDou8VKU2aEF_UXsxGdmvLzzAtVM9V0I_X5lx2"
+}
